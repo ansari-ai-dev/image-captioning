@@ -1,3 +1,5 @@
 experiment_id,model,seed,hardware,epochs_run,best_epoch,batch_size,learning_rate,optimizer,weight_decay,dropout,encoder_frozen,total_params,trainable_params,best_val_loss,training_time_min,notes
-lstm_baseline,LSTM+Attention,42,Colab T4,15,8,32,0.0004,Adam,0.0,0.5,True,34077603,10569571,2.6499,102.8,"Overfits after epoch 8; checkpoint-selected, no early stopping active yet"
-transformer_baseline,Transformer,42,Colab T4,7,4,32,0.0003,Adam,0.0,0.1,True,44097698,20589666,2.6668,46.0,Early-stopped at epoch 7; converged ~2x faster than LSTM
+lstm_weight_decay,LSTM+Attention,42,Colab T4,15,13,32,0.0004,Adam,0.0001,0.5,True,34077603,10569571,2.7239,102.7,weight_decay=0.0001 regularization experiment
+transformer_weight_decay,Transformer,42,Colab T4,8,5,32,0.0003,Adam,0.0001,0.1,True,44097698,20589666,2.6262,53.1,weight_decay=0.0001 regularization experiment
+final_lstm,LSTM+Attention,42,Colab T4,11,8,32,0.0004,Adam,0.0,0.5,True,34077603,10569571,2.6466,73.7,weight_decay=0.0 regularization experiment
+final_transformer,Transformer,42,Colab T4,8,5,32,0.0003,Adam,0.0001,0.1,True,44097698,20589666,2.6284,51.2,weight_decay=0.0001 regularization experiment

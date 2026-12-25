@@ -1,0 +1,21 @@
+model,image,cider,generated,ref1,ref2
+final_lstm,2862469183_a4334b904a.jpg,0.0,two dogs are playing in the grass,a big brown dog jumps over a small black dog,a big gold colored dog jumping over a smaller black dog
+final_lstm,3378553508_e37e281d25.jpg,0.0,a <UNK> <UNK> <UNK>,behind a 3rd st sign and traffic light building construction continues,on a multi story construction site a number of workers in red shirts lean on temporary railings and rest
+final_lstm,1453366750_6e8cf601bf.jpg,0.0,a girl in a red dress and a woman in a red dress,two children are shown upside down,two girls lay upside down on their bed
+final_lstm,2902486045_6298eb22ef.jpg,0.0,a dog is jumping up to catch a frisbee,two dogs are peeing at a red fire hydrant,two dogs are urinating on the red fire hydrant
+final_lstm,937559727_ae2613cee5.jpg,0.0,a woman with a <UNK> <UNK> is sitting on a lake,a blonde fisherman standing in the water prepares his hook,a fisherman wearing a waterproof jumpsuit looks at something in his hand
+final_lstm,3503624011_733d745d5a.jpg,0.0,two girls are holding a drink,a girl with a star painted on her face smiles,a lady in a sequined hat with red face paint
+final_lstm,2768972186_92787cd523.jpg,0.0,two dogs play with a toy,a big dog is biting a smaller dog on the leg,a dog bites the tail of another dog
+final_lstm,2665461736_595c87f0a3.jpg,0.0,a group of people sit around a <UNK>,a man in a yellow coat tends a fire a boy in a parka watches,a person cooking on a fire while a small child watches
+final_lstm,2376878930_dd3e7cc544.jpg,0.0,a little girl in a blue shirt and a <UNK> <UNK> down a street,a child holding a tennis racquet running on a tennis court,a child runs barefoot across a blacktop parking lot
+final_lstm,3115174046_9e96b9ce47.jpg,0.0,a man is skateboarding on a skateboard,a skateboarder casts a shadow jumping down stairs,a skateboarder flies off the stairs
+final_transformer,2862469183_a4334b904a.jpg,0.0,two dogs are running in the grass,a big brown dog jumps over a small black dog,a big gold colored dog jumping over a smaller black dog
+final_transformer,2917057791_3d68a055ca.jpg,0.0,children playing ice cream,a boy chases after a bird on a pier,a boy in a yellow shirt is looking at a bird on a wooden boardwalk
+final_transformer,2977379863_2e8d7a104e.jpg,0.0,two young girls wearing red <UNK> are smiling,a blonde girl in a black cape stands with other children in costumes,a girl in a black cape with a group of other children
+final_transformer,639120223_7db6bdb61f.jpg,0.0,a man in a <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK> <UNK>,two grocery store employees talk at a checkstand,two people are working at a coffee shop
+final_transformer,1453366750_6e8cf601bf.jpg,0.0,a girl in a red costume is surrounded by other cheerleaders,two children are shown upside down,two girls lay upside down on their bed
+final_transformer,3254645823_a7c072481c.jpg,0.0,a snowboarder is doing a trick on a snowy hill,two persons in midair snowboarding,two snowboarders are in the air over the snow
+final_transformer,2974587819_742fb7c338.jpg,0.0,a man in a blue shirt is standing in the grass,a group of guys play instruments outside,a group of men playing brass instruments
+final_transformer,3737492755_bcfb800ed1.jpg,0.0,a band performs a <UNK>,a man dressed in an indian costume plays the drums,a man in black yellow carnival feathers playing the drum
+final_transformer,186890601_8a6b0f1769.jpg,0.0,two people are hanging upside down from a tree lined <UNK>,a man in a maroon bathing suit swings on a rope on a lake,a man in red shorts swinging on a rope over a lake
+final_transformer,2768972186_92787cd523.jpg,0.0,two dogs fighting in a dirt field,a big dog is biting a smaller dog on the leg,a dog bites the tail of another dog

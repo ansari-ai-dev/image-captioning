@@ -20,22 +20,12 @@ from config import METRICS_DIR, FIGURES_DIR, RESULTS_DIR, IMAGES_DIR, SEED
 PRED_DIR = RESULTS_DIR / "predictions"
 
 LABELS = {
-    "lstm_baseline": "LSTM",
-    "lstm_weight_decay": "LSTM + WD",
-    "transformer_baseline": "Transformer",
-    "transformer_weight_decay": "Transformer + WD",
+    "final_lstm": "LSTM + Attention",
+    "final_transformer": "Transformer",
 }
-# Training time in minutes, copied from the Phase 6 experiment logs (experiments.csv).
-TRAIN_MIN = {
-    "lstm_baseline": 102.8,
-    "lstm_weight_decay": 102.7,
-    "transformer_baseline": 46.0,
-    "transformer_weight_decay": 53.1,
-}
-# Final model of each architecture, chosen in Phase 6 by lowest validation loss.
-FINAL_LSTM = "lstm_baseline"
-FINAL_TRANSFORMER = "transformer_weight_decay"
-COLORS = ["#4C72B0", "#8FA9D3", "#DD8452", "#EDB48E"]
+FINAL_LSTM = "final_lstm"
+FINAL_TRANSFORMER = "final_transformer"
+COLORS = ["#4C72B0", "#DD8452", "#55A868", "#C44E52"]
 
 
 def read_csv(path):
@@ -43,10 +33,21 @@ def read_csv(path):
         return list(csv.DictReader(f))
 
 
+def train_minutes():
+    """Training time of each final model, taken from the log written by train.py (experiments.csv)."""
+    times = {}
+    for row in read_csv(METRICS_DIR / "experiments.csv"):
+        times[row["experiment_id"]] = float(row["training_time_min"])   # last row wins
+    missing = [m for m in LABELS if m not in times]
+    if missing:
+        raise SystemExit(f"experiments.csv has no training time for: {missing}")
+    return times
+
+
 def fig_metrics(rows):
     metrics = [("bleu1", "BLEU-1"), ("bleu2", "BLEU-2"), ("bleu3", "BLEU-3"),
                ("bleu4", "BLEU-4"), ("cider", "CIDEr")]
-    width = 0.2
+    width = 0.8 / len(rows)
     fig, ax = plt.subplots(figsize=(10, 5))
     for k, row in enumerate(rows):
         xs = [i + (k - (len(rows) - 1) / 2) * width for i in range(len(metrics))]
@@ -71,7 +72,7 @@ def fig_efficiency(rows):
     panels = [
         ("Inference time per image (ms, batched)", [float(r["batch_ms_per_image"]) for r in rows]),
         ("Decoder parameters (millions)", [int(r["decoder_params"]) / 1e6 for r in rows]),
-        ("Training time (minutes)", [TRAIN_MIN[r["model"]] for r in rows]),
+        ("Training time (minutes)", [train_minutes()[r["model"]] for r in rows]),
     ]
     fig, axes = plt.subplots(1, 3, figsize=(14, 4.5))
     for ax, (title, vals) in zip(axes, panels):

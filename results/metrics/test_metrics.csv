@@ -1,0 +1,3 @@
+model,architecture,decoding,max_len,n_test_images,bleu1,bleu2,bleu3,bleu4,cider,avg_caption_len,distinct_captions_pct,top_caption_share_pct,top_caption,repeated_bigram_pct,unk_caption_pct,unique_words_used,decoder_params,total_params,model_size_mb,batch_ms_per_image,single_image_ms,hardware,seed
+final_lstm,lstm,greedy,30,810,61.51,43.7,30.02,20.25,53.76,10.29,91.5,0.6,a man climbs a rock face,15.7,12.8,364,10569571,34077603,136.3,3.83,25.9,Tesla T4,42
+final_transformer,transformer,greedy,30,810,58.76,41.29,27.9,18.53,49.45,10.69,94.3,0.6,a dog runs through a field,17.0,14.8,488,20589666,44097698,176.4,10.49,68.2,Tesla T4,42

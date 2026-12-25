@@ -3,7 +3,7 @@
 Used by evaluate.py (Phase 7), attention_viz.py (Phase 8) and the demo app (Phase 9).
 
 Caption one image from the command line:
-    python src/generate.py --image path/to/image.jpg --model transformer_weight_decay
+    python src/generate.py --image path/to/image.jpg --model final_transformer
 """
 import argparse
 import math
@@ -26,11 +26,10 @@ from models.transformer_decoder import DecoderTransformer
 MAX_LEN = 30  # longest caption we allow the model to generate (in words)
 
 # model name -> (architecture, checkpoint file name in CHECKPOINT_DIR)
+# These are the two FINAL models (retrained in Colab with the names final_lstm / final_transformer).
 MODEL_REGISTRY = {
-    "lstm_baseline": ("lstm", "lstm_best.pth"),
-    "lstm_weight_decay": ("lstm", "lstm_weight_decay_best.pth"),
-    "transformer_baseline": ("transformer", "transformer_best.pth"),
-    "transformer_weight_decay": ("transformer", "transformer_weight_decay_best.pth"),
+    "final_lstm": ("lstm", "final_lstm_best.pth"),
+    "final_transformer": ("transformer", "final_transformer_best.pth"),
 }
 
 
@@ -137,7 +136,7 @@ def caption_image(image_path, arch, encoder, decoder, vocab, device):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--image", required=True, help="path to any .jpg/.png image")
-    parser.add_argument("--model", default="transformer_weight_decay", choices=list(MODEL_REGISTRY))
+    parser.add_argument("--model", default="final_transformer", choices=list(MODEL_REGISTRY))
     args = parser.parse_args()
 
     device = get_device()

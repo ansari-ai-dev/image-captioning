@@ -1,4 +1,4 @@
-"""Phase 7: evaluate the trained models on the TEST set (greedy decoding).
+"""Phase 7: evaluate the two FINAL trained models on the TEST set (greedy decoding).
 
 Run this ONCE, after all tuning is finished (the test set must stay untouched until now):
     python evaluate.py
